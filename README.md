@@ -1,46 +1,43 @@
-# Awesome-Enterprise-Risk-Management
+![Awesome Enterprise Risk Management Banner](assets/banner.svg)
 
-## Top Enterprise Risk Management Ecosystem
+# 🛡️ Awesome Enterprise Risk Management (ERM & GRC)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesmme"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Risk-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Risk-Management?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Risk-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Enterprise-Risk-Management?style=social" alt="GitHub forks"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Governance, Risk & Compliance (GRC), Risk Registers & Heatmaps, Continuous Control Monitoring, Regulatory Compliance (ISO 27001, SOC 2, NIST, GDPR/DPDP), Third-Party Risk (TPRM) & Internal Audit Management*  
+**Curated List of Enterprise Risk Management (ERM) SaaS Platforms, Governance, Risk & Compliance (GRC) Suites, and Open-Source Risk & Compliance-as-Code Projects**  
+*Focused on Risk Registers & Heatmaps, Continuous Control Monitoring (CCM), Regulatory Compliance (ISO 27001, SOC 2, NIST CSF, PCI-DSS, HIPAA, GDPR/DPDP), Third-Party Risk Management (TPRM), and Internal Audit Management.*
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source GitHub projects** for **Enterprise Risk Management (ERM)** and **Integrated Risk Management (IRM)**. Whether you are a CISO, GRC lead, Chief Risk Officer, internal auditor, or compliance engineer, these tools help organizations maintain dynamic risk registers, map controls across regulatory frameworks, automate evidence collection, assess third-party vendor risks, and manage internal audit lifecycles.
 
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Risk Management (ERM)**. These Governance, Risk, and Compliance (GRC) platforms, compliance-as-code scanners, and audit workbenches enable organizations to maintain dynamic risk registers, map controls across regulatory frameworks (ISO 27001, SOC 2, NIST CSF, PCI-DSS, HIPAA, GDPR, India DPDP), automate evidence collection, assess third-party vendor risks (TPRM), and manage internal audit lifecycles.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-**Examples** include Oracle Risk Management & Compliance, Archer IRM, ServiceNow Governance, Risk, and Compliance (GRC), MetricStream, LogicGate Risk Cloud, Diligent One Platform, AuditBoard, OneTrust, Riskonnect, and Resolver (the category leaders). 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global pure-play **Enterprise Risk Management (ERM)** software market is estimated at **$4.3B–$6.0B** (within a broader **$21B–$23.3B** GRC/IRM software market), growing at roughly **10%–14% CAGR** through 2030 as organizations prioritize operational resilience, cyber risk quantification, and multi-framework compliance. Overall, the sector is **highly fragmented**—with 1,700+ specialized GRC and compliance automation tools and no single vendor holding more than ~5% total market share—though large enterprise deployments exhibit **medium concentration** as buyers consolidate point solutions into unified IRM platforms.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, full-stack open-source GRC & risk register suites (Eramba, CISO Assistant, SimpleRisk, MONARC, verinice), continuous cloud/infrastructure compliance-as-code scanners (Prowler, OpenSCAP, Cloud Custodian, Steampipe), and vulnerability/audit orchestration tools (DefectDojo, Wazuh, OpenGRC) — ideal for CISOs, GRC leads, risk officers, internal auditors, and compliance engineers.
+---
 
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,124 +52,118 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Riskonnect](https://riskonnect.com)** | Integrated Risk Management (IRM) software uniting enterprise risk registers, business continuity planning, third-party risk, health/safety, and claims management. | ~$30,000/year for baseline ~10-user module (~$283,000+/year full IRM) | No free tier or self-serve trial; evaluation via scheduled live demo and sales consultation | ~$100M–$160M+ est. rev. (PE-backed; valuation undisclosed) |
 | **[LogicGate Risk Cloud](https://logicgate.com)** | Agile, no-code GRC platform empowering risk and compliance teams to build connected risk registers, automated control testing, SOC 2/ISO mapping, and board reporting. | ~$10,000–$25,000+/year for smaller setups | No free tier or self-serve trial; evaluation via custom demo and sales consultation | ~$49M est. ARR ($156M–$166M funding; valuation undisclosed) |
 
+---
 
+## 💻 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise-grade open-source business intelligence and data visualization platform used to build executive ERM dashboards, risk heatmaps, and KRI/KPI reporting.
 
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source smart spreadsheet-database hybrid widely used by GRC and internal audit teams to build customizable risk registers, SOC 2 control trackers, and vendor inventories.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com)**  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Accessible open-source BI and analytics platform enabling risk and compliance teams to query control evidence and share automated audit dashboards.
 
-  Flagship modern, open-source GRC and cyber risk management platform supporting 60+ built-in frameworks (ISO 27001, SOC 2, NIST CSF, GDPR, DORA, NIS2), risk matrices, continuous audits, and EBIOS RM assessments.
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Modern open-source knowledge base hosting version-controlled corporate security policies, business continuity plans (BCP/DR), and incident response playbooks with SSO.
 
+- **[Trivy (`aquasecurity/trivy`)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+  Comprehensive open-source vulnerability, misconfiguration, SBOM, and compliance scanner for containers, Kubernetes, IaC, and cloud environments.
 
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+  Self-hosted open-source documentation platform ideal for organizing structured ISMS policies, standard operating procedures (SOPs), and audit documentation.
 
-- **[Eramba (`eramba/eramba`)](https://github.com)**  
-
-  Comprehensive, enterprise-grade open-source Governance, Risk, and Compliance (GRC) suite covering security policies, risk registers, compliance mapping, third-party audits, and automated review workflows.
-
-
-
-- **[SimpleRisk (`simplerisk/bundles`)](https://github.com)**  
-
-  Popular, accessible open-source Enterprise Risk Management system allowing risk managers to submit risks, plan mitigations, facilitate management reviews, and prioritize treatment plans.
-
-
-
-- **[MONARC (`monarc-project/MonarcAppFO`)](https://github.com)**  
-
-  Open-source information security risk analysis and assessment platform developed by CASES Luxembourg enabling structured ISO 27005 risk modeling, asset catalogs, and automated recommendations.
-
-
-
-- **[verinice (`SerNet/verinice`)](https://github.com)**  
-
-  Mature open-source Information Security Management System (ISMS) and risk management tool supporting ISO 27001, BSI IT-Grundschutz, and GDPR data-protection impact assessments.
-
-
-
-- **[Prowler (`prowler-cloud/prowler`)](https://github.com)**  
-
-  Leading open-source Cloud Security Posture Management (CSPM) and continuous compliance scanner auditing AWS, Azure, GCP, and Kubernetes against CIS, SOC 2, ISO 27001, HIPAA, PCI-DSS, and GDPR.
-
-
-
-- **[Cloud Custodian (`cloud-custodian/cloud-custodian`)](https://github.com)**  
-
-  CNCF open-source rules engine for cloud governance, continuous compliance enforcement, real-time remediation, and cost/security policy-as-code across AWS, Azure, and GCP.
-
-
-
-- **[Steampipe + Powerpipe (`turbot/powerpipe` & `turbot/steampipe`)](https://github.com)**  
-
-  Developer-friendly open-source compliance-as-code dashboards and SQL engines running thousands of automated CIS, NIST, SOC 2, and PCI-DSS benchmark checks across cloud and SaaS APIs.
-
-
-
-- **[OpenSCAP (`OpenSCAP/openscap`)](https://github.com)**  
-
-  NIST-certified open-source security compliance and vulnerability auditing toolkit evaluating Linux/enterprise endpoints against SCAP, CIS Benchmarks, and DISA STIG baselines.
-
-
-
-- **[DefectDojo (`DefectDojo/django-DefectDojo`)](https://github.com)**  
-
-  Industry-standard open-source Application Security Posture Management (ASPM) and risk tracking platform deduplicating findings across 150+ security scanners with SLA risk scoring.
-
-
-
-- **[Wazuh (`wazuh/wazuh`)](https://github.com)**  
-
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Comprehensive open-source XDR and SIEM platform featuring built-in regulatory compliance modules (PCI-DSS, GDPR, HIPAA, NIST 800-53, TSC/SOC 2) and continuous file integrity monitoring.
 
+- **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+  Leading open-source Cloud Security Posture Management (CSPM) and continuous compliance scanner auditing AWS, Azure, GCP, and Kubernetes against CIS, SOC 2, ISO 27001, HIPAA, PCI-DSS, and GDPR.
 
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source survey and assessment engine used by Third-Party Risk Management (TPRM) teams to distribute and score vendor security and compliance questionnaires.
 
-- **[OSCAL & Compliance Trestle (`oscal-compass/compliance-trestle`)](https://github.com)**  
+- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+  CNCF graduated declarative policy-as-code engine enforcing preventive compliance guardrails across CI/CD pipelines, Kubernetes clusters, Terraform plans, and microservices.
 
-  IBM-initiated open-source Python SDK and CLI implementing NIST's Open Security Controls Assessment Language (OSCAL) for Git-versioned, machine-readable Compliance-as-Code.
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+  Open-source relational spreadsheet-database with granular access rules, ideal for building dynamic risk matrices and audit workpapers.
 
+- **[Checkov (`bridgecrewio/checkov`)](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
+  Static code analysis tool for Infrastructure-as-Code (Terraform, CloudFormation, Kubernetes, Helm) detecting compliance and security misconfigurations before deployment.
 
+- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+  Kubernetes-native policy engine automating compliance validation, mutation, and audit reporting for cloud-native workloads.
 
-- **[Open Policy Agent (`open-policy-agent/opa`) & Kyverno (`kyverno/kyverno`)](https://github.com)**  
+- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+  Developer-friendly SQL engine querying cloud, SaaS, and infrastructure APIs in real time for continuous compliance and asset inventory.
 
-  CNCF graduated declarative policy-as-code engines enforcing preventive compliance guardrails across CI/CD pipelines, Kubernetes clusters, Terraform plans, and microservices.
+- **[Cloud Custodian (`cloud-custodian/cloud-custodian`)](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+  CNCF open-source rules engine for cloud governance, continuous compliance enforcement, real-time remediation, and cost/security policy-as-code across AWS, Azure, and GCP.
 
+- **[DefectDojo (`DefectDojo/django-DefectDojo`)](https://github.com/DefectDojo/django-DefectDojo)** [![GitHub stars](https://img.shields.io/github/stars/DefectDojo/django-DefectDojo?style=social&color=white)](https://github.com/DefectDojo/django-DefectDojo/stargazers)  
+  Industry-standard open-source Application Security Posture Management (ASPM) and risk tracking platform deduplicating findings across 150+ security scanners with SLA risk scoring.
 
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+  Flagship modern, open-source GRC and cyber risk management platform supporting 60+ built-in frameworks (ISO 27001, SOC 2, NIST CSF, GDPR, DORA, NIS2), risk matrices, continuous audits, and EBIOS RM assessments.
 
-- **[Fides (`ethyca/fides`)](https://github.com)**  
+- **[Cartography (`lyft/cartography`)](https://github.com/lyft/cartography)** [![GitHub stars](https://img.shields.io/github/stars/lyft/cartography?style=social&color=white)](https://github.com/lyft/cartography/stargazers)  
+  Open-source infrastructure-graph tool consolidating assets and relationships into Neo4j to visualize blast radius, attack paths, and compliance scope.
 
+- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+  Scalable open-source security incident response platform supporting risk-event triage, evidence tracking, and regulatory breach-notification workflows.
+
+- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+  Mature open-source survey engine used by TPRM and audit teams to run structured vendor risk assessments and internal control self-assessments.
+
+- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+  Open-source SOAR platform automating security operations, compliance evidence collection, and risk-event orchestration across GRC tools.
+
+- **[OpenSCAP (`OpenSCAP/openscap`)](https://github.com/OpenSCAP/openscap)** [![GitHub stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
+  NIST-certified open-source security compliance and vulnerability auditing toolkit evaluating Linux/enterprise endpoints against SCAP, CIS Benchmarks, and DISA STIG baselines.
+
+- **[Klaro (`kiprotect/klaro`)](https://github.com/kiprotect/klaro)** [![GitHub stars](https://img.shields.io/github/stars/kiprotect/klaro?style=social&color=white)](https://github.com/kiprotect/klaro/stargazers)  
+  Lightweight, privacy-respecting open-source Consent Management Platform (CMP) helping enterprises comply with GDPR, ePrivacy, and regional data protection regulations.
+
+- **[Powerpipe (`turbot/powerpipe`)](https://github.com/turbot/powerpipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/powerpipe?style=social&color=white)](https://github.com/turbot/powerpipe/stargazers)  
+  Open-source compliance-as-code dashboards running thousands of automated CIS, NIST, SOC 2, and PCI-DSS benchmark checks on top of Steampipe.
+
+- **[Fides (`ethyca/fides`)](https://github.com/ethyca/fides)** [![GitHub stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
   Leading open-source data privacy engineering platform (OneTrust alternative) automating data mapping, GDPR/CCPA/DPDP data-subject requests (DSRs), and consent governance.
 
+- **[Compliance Trestle (`oscal-compass/compliance-trestle`)](https://github.com/oscal-compass/compliance-trestle)** [![GitHub stars](https://img.shields.io/github/stars/oscal-compass/compliance-trestle?style=social&color=white)](https://github.com/oscal-compass/compliance-trestle/stargazers)  
+  IBM-initiated open-source Python SDK and CLI implementing NIST's Open Security Controls Assessment Language (OSCAL) for Git-versioned, machine-readable Compliance-as-Code.
 
+- **[verinice (`SerNet/verinice`)](https://github.com/SerNet/verinice)** [![GitHub stars](https://img.shields.io/github/stars/SerNet/verinice?style=social&color=white)](https://github.com/SerNet/verinice/stargazers)  
+  Mature open-source Information Security Management System (ISMS) and risk management tool supporting ISO 27001, BSI IT-Grundschutz, and GDPR data-protection impact assessments.
 
-- **[Klaro (`kiprotect/klaro`) & Orejime](https://github.com)**  
+- **[MONARC (`monarc-project/MonarcAppFO`)](https://github.com/monarc-project/MonarcAppFO)** [![GitHub stars](https://img.shields.io/github/stars/monarc-project/MonarcAppFO?style=social&color=white)](https://github.com/monarc-project/MonarcAppFO/stargazers)  
+  Open-source information security risk analysis and assessment platform developed by CASES Luxembourg enabling structured ISO 27005 risk modeling, asset catalogs, and automated recommendations.
 
-  Lightweight, privacy-respecting open-source Consent Management Platforms (CMP) helping enterprises comply with GDPR, ePrivacy, and regional data protection regulations.
+- **[SimpleRisk (`simplerisk/bundles`)](https://github.com/simplerisk/bundles)** [![GitHub stars](https://img.shields.io/github/stars/simplerisk/bundles?style=social&color=white)](https://github.com/simplerisk/bundles/stargazers)  
+  Popular, accessible open-source Enterprise Risk Management system allowing risk managers to submit risks, plan mitigations, facilitate management reviews, and prioritize treatment plans.
 
+---
 
+## 🤝 How to Contribute
 
-- **[Grist (`gristlabs/grist-core`) & NocoDB (`nocodb/nocodb`)](https://github.com)**  
+Contributions are welcome! Please open a Pull Request or Issue to add new ERM/GRC tools, update pricing/valuation figures, or fix broken links.
 
-  Modern open-source relational spreadsheet-database hybrids widely used by GRC and internal audit teams to build customizable risk matrices, SOC 2 control trackers, and vendor questionnaires.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Risk-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Risk-Management&type=date&legend=top-left)
 
-- **[Formbricks (`formbricks/formbricks`) & LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com)**  
+---
 
-  Open-source survey and assessment engines used by Third-Party Risk Management (TPRM) teams to distribute and score vendor security and compliance questionnaires.
+## 💖 Support
 
-
-
-- **[Outline (`outline/outline`) & BookStack (`BookStackApp/BookStack`)](https://github.com)**  
-
-  Modern open-source knowledge bases hosting version-controlled corporate security policies, business continuity plans (BCP/DR), and incident response playbooks with SSO.
-
-
-
-- **[Shuffle (`Shuffle/Shuffle`) & TheHive (`TheHive-Project/TheHive`)](https://github.com)**  
-
-  Open-source SOAR and incident case-management platforms automating risk-event triage, evidence collection, and regulatory breach-notification workflows.
-
-
-
-- **[Apache Superset (`apache/superset`) & Metabase (`metabase/metabase`)](https://github.com)**
+Thank you for exploring **Awesome Enterprise Risk Management**! 🙏  
+If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new ERM/GRC resources
+- 📢 **Sharing** it with your security, risk, and compliance peers
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
