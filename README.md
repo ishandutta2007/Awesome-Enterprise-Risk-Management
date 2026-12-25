@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Risk Management and Compliance](https://oracle.com)**  
-
-  Enterprise risk and financial governance cloud utilizing AI-driven access controls, Segregation of Duties (SoD) monitoring, and automated audit workflows across Oracle ERP/HCM.
-
-
-
-- **[Archer Integrated Risk Management (IRM)](https://archerirm.com)**  
-
-  Industry-benchmark enterprise GRC platform uniting IT/cyber risk, operational risk, third-party governance, business resiliency, and regulatory compliance management.
-
-
-
-- **[ServiceNow Governance, Risk, and Compliance (GRC / IRM)](https://servicenow.com)**  
-
-  Connected enterprise risk platform embedding continuous control monitoring, policy lifecycle management, vendor risk, and audit workflows directly into IT and business operations.
-
-
-
-- **[MetricStream](https://metricstream.com)**  
-
-  Enterprise GRC and Integrated Risk Management suite delivering AI-powered cyber risk quantification, operational resilience, compliance management, and internal audit orchestration.
-
-
-
-- **[LogicGate Risk Cloud](https://logicgate.com)**  
-
-  Agile, no-code GRC platform empowering risk and compliance teams to build connected risk registers, automated control testing, SOC 2/ISO mapping, and board reporting.
-
-
-
-- **[Diligent One Platform](https://diligent.com)**  
-
-  Unified GRC, audit, and board governance platform connecting enterprise risk registers, internal audit analytics (ACL), ESG compliance, and executive board reporting.
-
-
-
-- **[AuditBoard](https://auditboard.com)**  
-
-  Cloud-native audit, risk, ESG, and InfoSec compliance platform streamlining SOX testing, internal audits, automated evidence collection, and cross-framework control mapping.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise trust intelligence platform uniting privacy & consent management (GDPR/CCPA/DPDP), third-party vendor risk (TPRM), AI governance, and ethics/compliance workflows.
-
-
-
-- **[Riskonnect](https://riskonnect.com)**  
-
-  Integrated Risk Management (IRM) software uniting enterprise risk registers, business continuity planning, third-party risk, health/safety, and claims management.
-
-
-
-- **[Resolver (by Kroll)](https://resolver.com)**  
-
-  Risk intelligence and incident management platform connecting enterprise risk assessments, internal audit, compliance, and corporate security investigations.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Risk Management and Compliance](https://oracle.com)** | Enterprise risk and financial governance cloud utilizing AI-driven access controls, Segregation of Duties (SoD) monitoring, and automated audit workflows across Oracle ERP/HCM. | ~$200–$275/user/month (add-on to Oracle Cloud ERP; custom quote) | No self-serve free tier or trial; evaluation via scheduled live demo or guided PoC with sales | ~$649.4B market cap (FY26 revenue: $67.36B) |
+| **[ServiceNow Governance, Risk, and Compliance (GRC / IRM)](https://servicenow.com)** | Connected enterprise risk platform embedding continuous control monitoring, policy lifecycle management, vendor risk, and audit workflows directly into IT and business operations. | ~$50,000–$100,000+/year (~$125–$375+/operator/month) | No public free tier or self-serve trial; custom live demo/PoC via sales (temp dev instance for existing customers) | ~$81B–$83B market cap (FY25 revenue: $13.28B) |
+| **[OneTrust](https://onetrust.com)** | Enterprise trust intelligence platform uniting privacy & consent management (GDPR/CCPA/DPDP), third-party vendor risk (TPRM), AI governance, and ethics/compliance workflows. | ~$10,000/year minimum contract | No free tier or self-serve trial; evaluation via sales-coordinated demo | ~$4.5B valuation (~$500M–$550M ARR) |
+| **[Resolver (by Kroll)](https://resolver.com)** | Risk intelligence and incident management platform connecting enterprise risk assessments, internal audit, compliance, and corporate security investigations. | ~$10,000/year for basic entry module (~$35,000–$60,000+/year typical) | No free tier or self-serve trial; evaluation via custom product demo and guided walkthrough | ~$4.2B parent valuation (Kroll; ~$1.3B–$1.8B parent rev.) |
+| **[Diligent One Platform](https://diligent.com)** | Unified GRC, audit, and board governance platform connecting enterprise risk registers, internal audit analytics (ACL), ESG compliance, and executive board reporting. | ~$5,000/year entry-level single-module (scales to $100,000+/year) | No free tier or self-serve trial; evaluation via personalized product demo with sales | ~$3.1B–$4.4B valuation (~$500M–$600M+ ARR) |
+| **[AuditBoard](https://auditboard.com)** | Cloud-native audit, risk, ESG, and InfoSec compliance platform streamlining SOX testing, internal audits, automated evidence collection, and cross-framework control mapping. | ~$21,000–$46,000+/year baseline mid-market contract | No free tier or self-serve trial; evaluation via formal product demo and sales consultation | >$3.0B valuation (>$200M ARR) |
+| **[Archer Integrated Risk Management (IRM)](https://archerirm.com)** | Industry-benchmark enterprise GRC platform uniting IT/cyber risk, operational risk, third-party governance, business resiliency, and regulatory compliance management. | ~$55,000–$80,000+/year entry-level SaaS deployment | No free tier or self-serve trial; evaluation via customized demo and consultation | >$2.0B valuation (~$220M–$255M est. rev.) |
+| **[MetricStream](https://metricstream.com)** | Enterprise GRC and Integrated Risk Management suite delivering AI-powered cyber risk quantification, operational resilience, compliance management, and internal audit orchestration. | ~$60,000–$75,000/year baseline single-module deployment | No free tier or self-serve trial; evaluation via personalized demo with sales | ~$478M valuation (~$100M–$250M est. rev.) |
+| **[Riskonnect](https://riskonnect.com)** | Integrated Risk Management (IRM) software uniting enterprise risk registers, business continuity planning, third-party risk, health/safety, and claims management. | ~$30,000/year for baseline ~10-user module (~$283,000+/year full IRM) | No free tier or self-serve trial; evaluation via scheduled live demo and sales consultation | ~$100M–$160M+ est. rev. (PE-backed; valuation undisclosed) |
+| **[LogicGate Risk Cloud](https://logicgate.com)** | Agile, no-code GRC platform empowering risk and compliance teams to build connected risk registers, automated control testing, SOC 2/ISO mapping, and board reporting. | ~$10,000–$25,000+/year for smaller setups | No free tier or self-serve trial; evaluation via custom demo and sales consultation | ~$49M est. ARR ($156M–$166M funding; valuation undisclosed) |
 
 
 
